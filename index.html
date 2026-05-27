@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моє Портфоліо</title>
+    
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-spy="scroll" data-target=".navbar" data-offset="50">
+
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark fixed-top">
+        <a class="navbar-brand" href="#">Portfolio</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">Про мене</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Навички</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Проекти</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Контакти</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="jumbotron text-center hero-section" style="margin-bottom:0; margin-top: 50px;">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=150&h=150&q=80" class="rounded-circle mb-3 profile-img" alt="Фото профілю">
+        <h1>Ім'я Прізвище</h1>
+        <p>Студент / Junior Developer</p>
+        <p class="lead">Створюю продукти, які вирішують проблеми.</p>
+    </div>
+
+    <div id="about" class="container p-5">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <h2>Про мене</h2>
+                <p class="mt-4">Привіт! Я студент, який захоплюється програмуванням та сучасними веб-технологіями. Постійно вдосконалюю свої навички, вивчаю нові фреймворки та інструменти. Моя мета — стати професійним розробником та створювати корисний софт.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="skills" class="container-fluid bg-light p-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Мої навички</h2>
+            <div class="row text-center">
+                <div class="col-sm-4 p-3">
+                    <div class="skill-box">
+                        <h4>C++</h4>
+                        <p>Основи ООП, робота з пам'яттю, алгоритми.</p>
+                    </div>
+                </div>
+                <div class="col-sm-4 p-3">
+                    <div class="skill-box">
+                        <h4>Веб-розробка</h4>
+                        <p>HTML5, CSS3, JavaScript, адаптивна верстка.</p>
+                    </div>
+                </div>
+                <div class="col-sm-4 p-3">
+                    <div class="skill-box">
+                        <h4>Bootstrap 4</h4>
+                        <p>Робота з grid-системою та компонентами.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="projects" class="container p-5">
+        <h2 class="text-center mb-4">Останні проекти</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card portfolio-card">
+                    <img class="card-img-top" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=300&h=200&q=80" alt="Проект 1">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Проект 1</h4>
+                        <p class="card-text">Розробка архітектури бази даних.</p>
+                        <a href="#" class="btn btn-outline-dark">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card portfolio-card">
+                    <img class="card-img-top" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=300&h=200&q=80" alt="Проект 2">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Проект 2</h4>
+                        <p class="card-text">Створення адаптивного веб-додатку.</p>
+                        <a href="#" class="btn btn-outline-dark">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card portfolio-card">
+                    <img class="card-img-top" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=300&h=200&q=80" alt="Проект 3">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Проект 3</h4>
+                        <p class="card-text">Оптимізація бекенд-процесів.</p>
+                        <a href="#" class="btn btn-outline-dark">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="bg-dark text-white text-center p-4">
+        <h3>Зв'язатися зі мною</h3>
+        <p>Email: example@email.com | Телефон: +380 XX XXX XX XX</p>
+        <p class="mt-3">&copy; <span id="currentYear"></span> Всі права захищено.</p>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
